@@ -2,7 +2,7 @@
 	<link rel="stylesheet" href="https://www.dpofrose.com/includes/format/menus.css">
 	<link rel="stylesheet" href="https://www.dpofrose.com/includes/format/socials.css">
 	<hr>
-	<button type="button" onclick="footerMenuFunc('streaming')">Streaming</button> | 
+	<button type="button" onclick="footerMenuFunc('streaming')">Listen</button> | 
 	<button type="button" onclick="footerMenuFunc('socials')">Socials</button>
 	<br>
 	<div id="footermenu"></div>
