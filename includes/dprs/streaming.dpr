@@ -38,6 +38,7 @@
 
 <!--
 https://music.amazon.com/artists/B0HR3C2NTM
+https://tidal.com/artist/d-p-of-rose/89788406
 https://www.deezer.com/us/artist/427087021
 https://www.iheart.com/artist/d-p-of-rose-53330268/
 https://www.pandora.com/artist/d-p-of-rose/ARfKf9m6x5tcd99
