@@ -8,7 +8,7 @@
 	<div id="footermenu"></div>
 	<br>
 	<span class="socmagfoot">
-		<a href="https://discord.gg/3F4K4khexk" target="_blank" rel="noopener noreferrer">
+		<a href="https://discord.dpofrose.com" target="_blank" rel="noopener noreferrer">
 			Join The Official D. P. of Rose Discord Server
 		</a>
 	</span><br>
