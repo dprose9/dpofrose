@@ -1,5 +1,5 @@
 <span class="socblufoot">
-	<a href="https://www.facebook.com/d.p.of.rose" target="_blank" rel="noopener noreferrer">
+	<a href="https://facebook.dpofrose.com" target="_blank" rel="noopener noreferrer">
 		Facebook
 	</a>
 </span> | 
@@ -9,7 +9,7 @@
 	</a>
 </span> | 
 <span class="socmagfoot">
-	<a href="https://www.instagram.com/dpofrose" target="_blank" rel="noopener noreferrer">
+	<a href="https://instagram.dpofrose.com" target="_blank" rel="noopener noreferrer">
 		Instagram
 	</a>
 </span> | 
@@ -24,7 +24,7 @@
 	</a>
 </span> | 
 <span class="socgryfoot">
-	<a href="https://www.threads.com/@dpofrose" target="_blank" rel="noopener noreferrer">
+	<a href="https://threads.dpofrose.com" target="_blank" rel="noopener noreferrer">
 		Threads
 	</a>
 </span> | 
