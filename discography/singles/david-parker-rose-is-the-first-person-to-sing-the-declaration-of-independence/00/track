@@ -1,0 +1,13 @@
+<style>
+	.butt00 button {
+		background-color: #000000 !important;
+		color: #FFFF55 !important;
+		border: 2px solid #FFFF55 !important;
+	}
+</style>
+<h3>David Parker Rose Is The First Person To Sing The Declaration Of Independence</h3>
+<h3>
+	<button type="button" onclick="creditsFunc('01')">Stream</button>
+	<button type="button" onclick="lyricsFunc('01')">Purchase</button>
+</h3>
+<div id="albinfo"></div>
