@@ -2,21 +2,23 @@
 <h3 style="text-align: left">
 	<div class="socmag" style="border: 2px solid #FFFFFF">
 		<a style="display: flex" href="https://music.apple.com/us/album/david-parker-rose-is-the-first-person-to-sing/6832758949" target="_blank" rel="noopener noreferrer">
+			<br>
 			&nbsp;▶︎&nbsp;iTunes
+			<br>
 		</a>
 	</div>
-	<div class="socblu">
-		<a href="https://dpofrose.bandcamp.com/album/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence" target="_blank" rel="noopener noreferrer">
+	<div class="socblu" style="border: 2px solid #FFFFFF">
+		<a style="display: flex" href="https://dpofrose.bandcamp.com/album/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence" target="_blank" rel="noopener noreferrer">
 			Bandcamp
 		</a>
 	</div>
-	<div class="soctrq">
-		<a href="https://us.7digital.com/artist/d-p-of-rose/release/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence-82799416" target="_blank" rel="noopener noreferrer">
+	<div class="soctrq" style="border: 2px solid #FFFFFF">
+		<a style="display: flex" href="https://us.7digital.com/artist/d-p-of-rose/release/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence-82799416" target="_blank" rel="noopener noreferrer">
 			7Digital
 		</a>
 	</div>
-	<div class="socgry">
-		<a href="https://www.qobuz.com/us-en/album/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence-d-p-of-rose/t93shodumhg4f" target="_blank" rel="noopener noreferrer">
+	<div class="socgry" style="border: 2px solid #FFFFFF">
+		<a style="display: flex" href="https://www.qobuz.com/us-en/album/david-parker-rose-is-the-first-person-to-sing-the-declaration-of-independence-d-p-of-rose/t93shodumhg4f" target="_blank" rel="noopener noreferrer">
 			Qobuz
 		</a>
 	</div>
