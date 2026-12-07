@@ -141,16 +141,32 @@
 				<br>
 				<section class="column">
 					<div>
-						<h4>
+						<h3>
 							<span class="butt00"><button type="button" onclick="trackFunc('00')">Listen</button></span><br>
 							<br>
+						</h3>
+						<h4>
 							Tracklist:<br>
 							<br>
 							<span class="butt01">01. <button type="button" onclick="trackFunc('01')">The Declaration Of Independence</button></span><br>
 							<span class="butt02">02. <button type="button" onclick="trackFunc('02')">An Obligatory 60 Seconds Of Silence</button></span><br>
 						</h4>
 					</div>
-					<div id="trksel"><span style="font-weight: bold; text-align: center; font-size: min(2vw, 1.75em);">Click a song on the left for info!</span></div>
+					<div id="trksel">
+						<style>
+							.butt00 button {
+								background-color: #000000 !important;
+								color: #FFFF55 !important;
+								border: 2px solid #FFFF55 !important;
+							}
+						</style>
+						<h3>David Parker Rose Is The First Person To Sing The Declaration Of Independence</h3>
+						<h3>
+							<button type="button" onclick="creditsFunc('00')">Stream</button>
+							<button type="button" onclick="lyricsFunc('00')">Purchase</button>
+						</h3>
+						<div id="albinfo"></div>
+					</div>
 				</section>
 				<br>
 				<br>
