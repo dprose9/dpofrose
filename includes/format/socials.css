@@ -400,16 +400,16 @@ DOS COLOR HEX CODE REFERENCE:
 }
 
 .soctikfoot a:hover{
-	animation: tikhov 1s steps(1, end) infinite alternate;
+	animation: tikhovfoot 1s steps(1, end) infinite alternate;
 	text-decoration: none;
 }
 
 .soctikfoot a:active{
-	animation: tikact 1s steps(1, end) infinite alternate;
+	animation: tikactfoot 1s steps(1, end) infinite alternate;
 	text-decoration: none;
 }
 
-@keyframes tikhov {
+@keyframes tikhovfoot {
 	0%, 50% {
 		color: #55FFFF;
 	}
@@ -418,7 +418,7 @@ DOS COLOR HEX CODE REFERENCE:
 	}
 }
 
-@keyframes tikact {
+@keyframes tikactfoot {
 	0%, 50% {
 		color: #00AAAA;
 	}

@@ -40,7 +40,7 @@ Stream:&nbsp;
 	</a>
 </span> | 
 <span class="soctrqfoot">	
-	<a href="https://www.kkbox.dpofrose.com" target="_blank" rel="noopener noreferrer">
+	<a href="https://kkbox.dpofrose.com" target="_blank" rel="noopener noreferrer">
 		KKBox
 	</a>
 </span> | 
