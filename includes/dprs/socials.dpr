@@ -14,7 +14,7 @@
 	</a>
 </span> | 
 <span class="soctikfoot">
-	<a href="https://tiktok.dpofrose" target="_blank" rel="noopener noreferrer">
+	<a href="https://tiktok.dpofrose.com" target="_blank" rel="noopener noreferrer">
 		TikTok
 	</a>
 </span> | 
