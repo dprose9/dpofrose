@@ -115,6 +115,13 @@ button:active {
 	color:#FFFFFF;
 }
 
+.album h1 {
+	white-space: nowrap;
+	font-weight: bold;
+	text-align: center;
+	font-size: min(2vw, 3em);
+}
+
 .album h2 {
 	white-space: nowrap;
 	font-weight: bold;
