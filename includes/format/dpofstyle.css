@@ -177,6 +177,12 @@ button:active {
 	gap: 20px;
 }
 
+.albcolumn {
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+	gap: 20px;
+}
+
 .feedcolumn {
 	display: grid;
 	grid-template-columns: 100px 1fr;
