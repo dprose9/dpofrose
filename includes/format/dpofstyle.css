@@ -179,7 +179,7 @@ button:active {
 
 .albcolumn {
 	display: grid;
-	grid-template-columns: 1fr 2fr;
+	grid-template-columns: 1fr 1.25fr;
 	gap: 20px;
 }
 
